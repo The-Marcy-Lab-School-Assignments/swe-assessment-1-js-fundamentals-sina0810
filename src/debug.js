@@ -13,17 +13,18 @@
 
 const fixVariables = (temp) => {
   if (temp < 30) {
-    const msg = 'Pretty chilly.';
+    const msg =  'Pretty chilly.';
   } else if (temp < 70) {
-    const msg = 'Not bad.';
+ const mrg =  'Not bad.';
   } else if (temp < 100) {
-    const msg = 'On the hot side.';
+  const mrg = 'On the hot side.';
   } else {
-    const msg = 'I will die of heat.';
+    const mrg = 'I will die of heat.';
   }
+
   console.log(msg);
   console.log("And that's how I feel about the temp!");
-  return msg;
+  return temp;
 };
 
 // ============================================
@@ -34,7 +35,7 @@ const fixVariables = (temp) => {
 
 const doubleAllItemsPurely = (arr) => {
   for (let i = 0; i < arr.length; i++) {
-    arr[i] = arr[i] * 2;
+    arr()[i] = arr[i] * 2;
   }
   return arr;
 };

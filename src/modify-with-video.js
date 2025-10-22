@@ -20,7 +20,7 @@
   - The bugs you found (what's wrong and why)
   - The fixes you implemented
 
-  ADD YOUR LOOM LINK HERE: __________
+  ADD YOUR LOOM LINK HERE: _________  
 */
 
 const players = [
@@ -32,7 +32,7 @@ const players = [
 
 const increaseScore = (name) => {
   for (let i = 0; i <= players.length; i++) {
-    if (players[i].name = name) {
+    if (players[i].name = name ) {
       players[i].score += 1;
     }
   }

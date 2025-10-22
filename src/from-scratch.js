@@ -15,6 +15,19 @@
 
 const petJudger = (petBreed, petName) => {
   // Your code here
+  if (petBreed !== '' || petName !== ''){
+    return `Missing information. Please provide a valid pet.`
+  } else if (petBreed === 'dog' && petName === ''){
+    return `I love dogs! ${petName} is so cute!`
+  } else if (petBreed === 'cat' && petName === ''){
+    return `I love cats! ${petName} is so cute!`
+  } else if (petBreed === 'turtle' && petName === ''){
+    return `Who doesn't love a good turtle? ${petName} is the tops.`
+  } else if (petBreed === 'snake' && petName === ''){
+    return `Not a fan, please take ${petName} and leave.`
+  } else if (petBreed){
+    return `What an intresting pet.`
+  }
 };
 
 // ============================================
@@ -23,7 +36,12 @@ const petJudger = (petBreed, petName) => {
 
 const loopFromOneUpToAnother = (firstNum, secondNum) => {
   // Your code here
+ 
+  for (let i =1; i < secondNum; i++){
+  console.log(i)
+  }
 };
+
 
 // ============================================
 // Question 3: shoutEveryLetterForLoop
@@ -31,6 +49,11 @@ const loopFromOneUpToAnother = (firstNum, secondNum) => {
 
 const shoutEveryLetterForLoop = (str) => {
   // Your code here
+  let word = ''
+  let words = word.split('')
+  for (let i = 0; i < str.length; i++){
+    capitalized = str.toUpperCase() + '!'
+  }
 };
 
 // ============================================
@@ -39,6 +62,16 @@ const shoutEveryLetterForLoop = (str) => {
 
 const letterCaseCounts = (str) => {
   // Your code here
+  let s = {}
+  for (let i = 0; i < str.length; i++){
+    if(s[str[i]] === s.lowercase){
+      return s.lowercasae 
+    } else if (s[str[i]] === s.uppercase){
+      return s.uppercase
+  } else {
+    return s
+  }
+  }
 };
 
 // ============================================
@@ -47,6 +80,7 @@ const letterCaseCounts = (str) => {
 
 const getNamesOfGreedyGnomes = (gnomes) => {
   // Your code here
+
 };
 
 // ============================================
