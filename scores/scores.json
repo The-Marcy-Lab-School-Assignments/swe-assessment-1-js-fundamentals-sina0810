@@ -12,7 +12,7 @@
       "FrScTe4": 0,
       "FrScTe5": 0,
       "FrScTe6": 0,
-      "FrScTe7": 0,
+      "FrScTe7": 1,
       "FrScTe8": 0,
       "FrScTe9": 0
     }
@@ -47,7 +47,7 @@
   },
   "humanReadable": {
     "Debug Tests": "0/3",
-    "finalTestScore": "FINAL SCORE: 0/12",
-    "From Scratch Tests": "0/9"
+    "finalTestScore": "FINAL SCORE: 1/12",
+    "From Scratch Tests": "1/9"
   }
 }
