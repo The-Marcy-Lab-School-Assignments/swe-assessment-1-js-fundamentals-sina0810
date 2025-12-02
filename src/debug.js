@@ -1,64 +1,64 @@
-/*
-  Fix the bugs in the following functions!
+// /*
+//   Fix the bugs in the following functions!
 
-  Read the comments to understand what each function should do.
-  Run the tests to see what's failing.
-  Fix the code to make all tests pass.
-*/
+//   Read the comments to understand what each function should do.
+//   Run the tests to see what's failing.
+//   Fix the code to make all tests pass.
+// */
 
-// ============================================
-// Question 1: fixVariables
-// ============================================
-// This function should print and return a message based on temperature
+// // ============================================
+// // Question 1: fixVariables
+// // ============================================
+// // This function should print and return a message based on temperature
 
-const fixVariables = (temp) => {
-  if (temp < 30) {
-    const msg =  'Pretty chilly.';
-  } else if (temp < 70) {
- const mrg =  'Not bad.';
-  } else if (temp < 100) {
-  const mrg = 'On the hot side.';
-  } else {
-    const mrg = 'I will die of heat.';
-  }
+// const fixVariables = (temp) => {
+//   if (temp < 30) {
+//     const msg =  'Pretty chilly.';
+//   } else if (temp < 70) {
+//  const mrg =  'Not bad.';
+//   } else if (temp < 100) {
+//   const mrg = 'On the hot side.';
+//   } else {
+//     const mrg = 'I will die of heat.';
+//   }
 
-  console.log(msg);
-  console.log("And that's how I feel about the temp!");
-  return temp;
-};
+//   console.log(msg);
+//   console.log("And that's how I feel about the temp!");
+//   return temp;
+// };
 
-// ============================================
-// Question 2: doubleAllItemsPurely
-// ============================================
-// This function should return a NEW array with all values doubled
-// It should NOT mutate the original array
+// // ============================================
+// // Question 2: doubleAllItemsPurely
+// // ============================================
+// // This function should return a NEW array with all values doubled
+// // It should NOT mutate the original array
 
-const doubleAllItemsPurely = (arr) => {
-  for (let i = 0; i < arr.length; i++) {
-    arr()[i] = arr[i] * 2;
-  }
-  return arr;
-};
+// const doubleAllItemsPurely = (arr) => {
+//   for (let i = 0; i < arr.length; i++) {
+//     arr()[i] = arr[i] * 2;
+//   }
+//   return arr;
+// };
 
-// ============================================
-// Question 3: sumArray
-// ============================================
-// This function should take in an array of numbers and return the sum of all the numbers
+// // ============================================
+// // Question 3: sumArray
+// // ============================================
+// // This function should take in an array of numbers and return the sum of all the numbers
 
-const sumArray = (nums) => {
-  let sum = 0;
-  for (let i = 1; i < nums; i++) {
-    sum += nums[i];
-  }
-  return sum;
-};
+// const sumArray = (nums) => {
+//   let sum = 0;
+//   for (let i = 1; i < nums; i++) {
+//     sum += nums[i];
+//   }
+//   return sum;
+// };
 
-// ============================================
-// Exports
-// ============================================
+// // ============================================
+// // Exports
+// // ============================================
 
-module.exports = {
-  fixVariables,
-  doubleAllItemsPurely,
-  sumArray,
-};
+// module.exports = {
+//   fixVariables,
+//   doubleAllItemsPurely,
+//   sumArray,
+// };
